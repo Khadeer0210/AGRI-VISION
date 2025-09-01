@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Rice",
+    "type": "Cereal",
+    "durationDays": 120,
+    "waterNeed": "high",
+    "notes": "Prefers standing water; suited to monsoon regions."
+  },
+  {
+    "name": "Wheat",
+    "type": "Cereal",
+    "durationDays": 110,
+    "waterNeed": "medium",
+    "notes": "Cool-season crop; prefers well-drained loamy soils."
+  },
+  {
+    "name": "Maize",
+    "type": "Cereal",
+    "durationDays": 100,
+    "waterNeed": "medium",
+    "notes": "Warm-season crop; tolerates heat; responds to nitrogen."
+  },
+  {
+    "name": "Millet",
+    "type": "Cereal",
+    "durationDays": 95,
+    "waterNeed": "low",
+    "notes": "Drought-tolerant; suitable for marginal soils."
+  },
+  {
+    "name": "Pulses",
+    "type": "Legume",
+    "durationDays": 95,
+    "waterNeed": "low",
+    "notes": "Fixes nitrogen; improves soil fertility."
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "brand": "AGRI VISION",
+  "nav": {
+    "myFarm": "My Farm",
+    "weather": "Weather",
+    "liveMap": "Live Weather Map",
+    "cropLibrary": "Crop Library",
+    "impact": "Our Impact",
+    "notifications": "Notifications",
+    "login": "Login"
+  },
+  "hero": {
+    "title": "Your hyper-local digital advisor",
+    "subtitle": "Improve crop yield, soil health, and planning with location-aware insights."
+  },
+  "geolocate": {
+    "request": "Allow location access to personalize insights",
+    "enabled": "Location enabled",
+    "error": "Unable to get your location"
+  },
+  "aria": {
+    "languageSelector": "Language selector"
+  },
+  "home": {
+    "quickInsights": "Quick Insights",
+    "soilHealth": "Soil Health",
+    "forecast": "Forecast",
+    "advisory": "Advisory",
+    "openAdvisory": "Open Advisory Chat"
+  }
+}
